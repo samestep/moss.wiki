@@ -26,6 +26,7 @@ Other possible goals:
 
 - bidirectional programming
 - [incremental programming](https://docs.rs/adapton/0.3.31/adapton/)
+- make performance analysis easier?
 
 Things that exist:
 
