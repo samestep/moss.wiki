@@ -21,3 +21,13 @@ A programming language. Goals/plans (in no particular order):
 - easy to make tools for
 - well-integrated with editors via a [language server](https://microsoft.github.io/language-server-protocol/)
 - easy to try in the browser, so core tools must compile to JS or Wasm
+
+Other possible goals:
+
+- bidirectional programming
+- [incremental programming](https://docs.rs/adapton/0.3.31/adapton/)
+
+Things that exist:
+
+- differentiable programming
+- probabilistic programming?
