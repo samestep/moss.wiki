@@ -3,6 +3,7 @@
 A programming language. Goals/plans (in no particular order):
 
 - quench my desire to make a programming language
+- garbage collected
 - immutability
 - steal Clojure's awesome philosophy of focusing on open data
 - bless JSON
@@ -15,3 +16,7 @@ A programming language. Goals/plans (in no particular order):
 - tackle the tradeoff between abstraction and understandability
 - make testing pleasant to do, while acknowledging [the realities of testing](https://engineering.fb.com/2020/12/10/developer-tools/probabilistic-flakiness/)
 - allow reasoning about the world at multiple levels of certainty, as opposed to Haskell's blunt `IO` monad
+- metaprogramming
+- declarative, like Haskell's function declarations and unlike Lisps imperatively `defun`ing
+- easy to make tools for
+- well-integrated with editors via a [language server](https://microsoft.github.io/language-server-protocol/)
