@@ -31,3 +31,4 @@ Things that exist:
 
 - differentiable programming
 - probabilistic programming?
+- the [Unison](https://www.unisonweb.org/) programming language
