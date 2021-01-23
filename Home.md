@@ -20,3 +20,4 @@ A programming language. Goals/plans (in no particular order):
 - declarative, like Haskell's function declarations and unlike Lisps imperatively `defun`ing
 - easy to make tools for
 - well-integrated with editors via a [language server](https://microsoft.github.io/language-server-protocol/)
+- easy to try in the browser, so core tools must compile to JS or Wasm
