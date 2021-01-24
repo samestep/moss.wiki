@@ -19,7 +19,7 @@ A programming language. Goals/plans (in no particular order):
 - metaprogramming
 - declarative, like Haskell's function declarations and unlike Lisps imperatively `defun`ing
 - easy to make tools for
-- well-integrated with editors via a [language server](https://microsoft.github.io/language-server-protocol/) written [in Rust](https://docs.rs/lsp-types/0.86.0/lsp_types/)
+- well-integrated with editors via a [language server](https://microsoft.github.io/language-server-protocol/) written [in](https://docs.rs/lsp-server/0.5.0/lsp_server/) [Rust](https://docs.rs/lsp-types/0.86.0/lsp_types/)
 - easy to try in the browser, so core tools must compile to JS or Wasm
 - Linux scripting
 - use generative property-based testing to fill in the gaps and help out the refinement type system
