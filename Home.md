@@ -22,6 +22,7 @@ A programming language. Goals/plans (in no particular order):
 - well-integrated with editors via a [language server](https://microsoft.github.io/language-server-protocol/)
 - easy to try in the browser, so core tools must compile to JS or Wasm
 - Linux scripting
+- use generative property-based testing to fill in the gaps and help out the refinement type system
 
 Other possible goals:
 
