@@ -23,7 +23,6 @@ A programming language. Goals/plans (in no particular order):
 - easy to try in the browser, so core tools must compile to JS or Wasm
 - Linux scripting
 - use generative property-based testing to fill in the gaps and help out the refinement type system
-- incrementally parsed using [tree-sitter](https://tree-sitter.github.io/tree-sitter/)
 
 Other possible goals:
 
