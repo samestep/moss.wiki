@@ -6,3 +6,4 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [tower-lsp](https://github.com/ebkalderon/tower-lsp)
     - [lsp-types 0.86 in tower-lsp](https://github.com/ebkalderon/tower-lsp/pull/246)
 - [`cargo install --locked`](https://github.com/rust-lang/cargo/issues/7169)
+- [Deno](https://deno.land/manual@v1.7.2/embedding_deno)
