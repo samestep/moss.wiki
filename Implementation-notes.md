@@ -5,3 +5,4 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [lsp_types](https://docs.rs/lsp-types/0.86.0/lsp_types/)
   - [tower-lsp](https://github.com/ebkalderon/tower-lsp)
 - [`cargo install --locked`](https://github.com/rust-lang/cargo/issues/7169)
+- [lsp-types 0.86 in tower-lsp](https://github.com/ebkalderon/tower-lsp/pull/246)
