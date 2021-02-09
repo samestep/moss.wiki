@@ -14,3 +14,6 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [flurry](https://docs.rs/flurry/0.3.1/flurry/)
   - [evmap](https://docs.rs/evmap/10.0.2/evmap/)
     - [left_right](https://docs.rs/left-right/0.11.0/left_right/)
+- immutable data structures
+  - [im](https://docs.rs/im/15.0.0/im/)
+  - [rpds](https://docs.rs/rpds/0.8.0/rpds/)
