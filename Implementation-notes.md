@@ -1,6 +1,6 @@
 Things I want to remember/use, but that aren't really goals of the language itself:
 
-- LSP:
+- LSP
   - [lsp_server](https://docs.rs/lsp-server/0.5.0/lsp_server/)
   - [lsp_types](https://docs.rs/lsp-types/0.86.0/lsp_types/)
   - [tower-lsp](https://github.com/ebkalderon/tower-lsp)
@@ -8,3 +8,7 @@ Things I want to remember/use, but that aren't really goals of the language itse
       - [lspower](https://crates.io/crates/lspower) (fork?)
 - [`cargo install --locked`](https://github.com/rust-lang/cargo/issues/7169)
 - [Deno](https://deno.land/manual@v1.7.2/embedding_deno)
+- concurrent hash maps
+  - [chashmap](https://docs.rs/chashmap/2.2.2/chashmap/index.html)
+  - [dashmap](https://docs.rs/dashmap/4.0.2/dashmap/)
+  - [left_right](https://docs.rs/left-right/0.11.0/left_right/)
