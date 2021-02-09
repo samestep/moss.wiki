@@ -11,4 +11,5 @@ Things I want to remember/use, but that aren't really goals of the language itse
 - concurrent hash maps
   - [chashmap](https://docs.rs/chashmap/2.2.2/chashmap/index.html)
   - [dashmap](https://docs.rs/dashmap/4.0.2/dashmap/)
+  - [flurry](https://docs.rs/flurry/0.3.1/flurry/)
   - [left_right](https://docs.rs/left-right/0.11.0/left_right/)
