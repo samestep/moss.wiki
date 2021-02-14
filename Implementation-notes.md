@@ -17,3 +17,4 @@ Things I want to remember/use, but that aren't really goals of the language itse
 - immutable data structures
   - [im](https://docs.rs/im/15.0.0/im/)
   - [rpds](https://docs.rs/rpds/0.8.0/rpds/)
+- [arc-swap](https://docs.rs/arc-swap/1.2.0/arc_swap/)
