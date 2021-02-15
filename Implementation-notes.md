@@ -18,3 +18,6 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [im](https://docs.rs/im/15.0.0/im/)
   - [rpds](https://docs.rs/rpds/0.8.0/rpds/)
 - [arc-swap](https://docs.rs/arc-swap/1.2.0/arc_swap/)
+- incremental computation
+  - [adapton](https://docs.rs/adapton/0.3.31/adapton/)
+  - [salsa](https://github.com/salsa-rs/salsa)
