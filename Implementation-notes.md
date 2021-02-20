@@ -21,3 +21,5 @@ Things I want to remember/use, but that aren't really goals of the language itse
 - incremental computation
   - [adapton](https://docs.rs/adapton/0.3.31/adapton/)
   - [salsa](https://github.com/salsa-rs/salsa)
+- VS Code (ish) in the browser
+  - [Monaco Editor](https://github.com/microsoft/monaco-editor)
