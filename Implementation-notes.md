@@ -16,8 +16,6 @@ Things I want to remember/use, but that aren't really goals of the language itse
     - [left_right](https://docs.rs/left-right/0.11.0/left_right/)
 - immutable data structures
   - [im](https://docs.rs/im/15.0.0/im/)
-- JavaScript code generation
-  - [Astring](https://github.com/davidbonnet/astring)
   - [rpds](https://docs.rs/rpds/0.8.0/rpds/)
 - [arc-swap](https://docs.rs/arc-swap/1.2.0/arc_swap/)
 - incremental computation
@@ -25,3 +23,5 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [salsa](https://github.com/salsa-rs/salsa)
 - VS Code (ish) in the browser
   - [Monaco Editor](https://github.com/microsoft/monaco-editor)
+- JavaScript code generation
+  - [Astring](https://github.com/davidbonnet/astring)
