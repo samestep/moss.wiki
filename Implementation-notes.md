@@ -25,3 +25,5 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [Monaco Editor](https://github.com/microsoft/monaco-editor)
 - JavaScript code generation
   - [Astring](https://github.com/davidbonnet/astring)
+- Caching Rust dependencies in GitHub Actions
+  - [Swatinem/rust-cache](https://github.com/Swatinem/rust-cache)
