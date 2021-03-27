@@ -6,3 +6,4 @@ Things I want to remember/use, but that aren't really goals of the language itse
 - JavaScript code generation
   - [Astring](https://github.com/davidbonnet/astring)
 - [`NO_COLOR`](https://no-color.org/)
+- [vim-lsp](https://github.com/prabirshrestha/vim-lsp)
