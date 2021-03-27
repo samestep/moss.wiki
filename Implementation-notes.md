@@ -5,3 +5,4 @@ Things I want to remember/use, but that aren't really goals of the language itse
   - [Monaco Editor](https://github.com/microsoft/monaco-editor)
 - JavaScript code generation
   - [Astring](https://github.com/davidbonnet/astring)
+- [`NO_COLOR`](https://no-color.org/)
