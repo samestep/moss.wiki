@@ -6,6 +6,7 @@ A programming language. Goals/plans (in no particular order):
 - garbage collected
 - immutability
 - steal Clojure's awesome philosophy of focusing on [open data](https://web.cecs.pdx.edu/~mpj/pubs/96-3.pdf)
+- probably [don't use namespaced map keys](https://vvvvalvalval.github.io/posts/clojure-key-namespacing-convention-considered-harmful.html)
 - bless JSON
 - refinement types
 - make backward compatibility easier
