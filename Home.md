@@ -2,7 +2,7 @@
 
 A programming language. Goals/plans (in no particular order):
 
-- quench my desire to make a programming language
+- scratch my itch to make a programming language
 - garbage collected
 - immutability
 - steal Clojure's awesome philosophy of focusing on [open data](https://web.cecs.pdx.edu/~mpj/pubs/96-3.pdf)
